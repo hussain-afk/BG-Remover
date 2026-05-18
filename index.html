@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Background Remover</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Magic Remove</h1>
+    <p>Upload an image to remove the background instantly.</p>
+
+    <div class="upload-area">
+        <input type="file" id="imageInput" accept="image/*">
+    </div>
+
+    <div id="fileInfo" style="display: none; margin-bottom: 20px; font-size: 14px; background: rgba(99, 102, 241, 0.1); padding: 8px; border-radius: 8px;">
+        Selected: <span id="fileNameDisplay" style="font-weight: bold;"></span>
+        
+    </div>
+    <button onclick="removeBg()">Remove Background</button>
+    
+
+    <div class="preview">
+        <img id="resultImage" />
+    </div>
+
+    <a id="downloadBtn" download="no_bg.png">Download Result</a>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
